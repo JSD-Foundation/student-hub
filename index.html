@@ -29,15 +29,33 @@
     <link rel="icon" type="image/png" href="favicon.png">
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="fgWDtSmtrFiRd7HblJOrkAX373FhECm5pZNpU7S6sHw" />
-    <script type="application/ld+json">
+    
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "JAD Foundation",
-  "url": "https://jsd-foundation.github.io/student-hub/",
-  "description": "JAD Foundation provides student-focused digital resources and educational services."
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://jsd-foundation.github.io/student-hub/#organization",
+      "name": "JSD Foundation",
+      "url": "https://jsd-foundation.github.io/student-hub/",
+      "description": "JSD Foundation provides student-focused digital resources and educational services."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jsd-foundation.github.io/student-hub/#website",
+      "url": "https://jsd-foundation.github.io/student-hub/",
+      "name": "JSD Student Hub",
+      "alternateName": "JSD Foundation",
+      "publisher": {
+        "@id": "https://jsd-foundation.github.io/student-hub/#organization"
+      },
+      "inLanguage": "en"
+    }
+  ]
 }
 </script>
+
 </head>
 
 <body>
